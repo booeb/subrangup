@@ -1,557 +1,634 @@
 <!DOCTYPE html>
-<html lang="bn">
+
+<html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booeb.com - কেনাকাটা শুরু করুন</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>No. 4 Subrang Union Parishad :: Smart Union</title>
+    <link rel="icon" href="https://subrangup.smartunionbd.com/storage/uploads/1726313051_IMG-20240514-WA0016_-_Sarwar_kamal_copy-removebg-preview.png" type="image/png">
+    <meta name="csrf-token" content="tNbQeCvpsyXdtrOCq6jpzsQk1rOv0VptmR2gCil8">
+
+    <link href="https://subrangup.smartunionbd.com/fonts/font.css" rel="stylesheet">
+
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/fontawesome-free/css/all.min.css">
+    <!-- Ionicons -->
+    <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/daterangepicker/daterangepicker.css">
+    <!-- iCheck -->
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+    <!-- JQVMap -->
+    <link rel="stylesheet" href="https://subrangup.smartunionbd.com/adminlte/plugins/jqvmap/jqvmap.min.css">
+
+    <link rel="stylesheet" href="https://subrangup.smartunionbd.com/adminlte/plugins/select2/css/select2.min.css">
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css">
+
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/bootstrap4-duallistbox/bootstrap-duallistbox.min.css">
+
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/bs-stepper/css/bs-stepper.min.css">
+
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/dropzone/min/dropzone.min.css">
+
+
+    <!-- Theme style -->
+    <link rel="stylesheet" href="https://subrangup.smartunionbd.com/adminlte/dist/css/adminlte.min.css">
+    <!-- overlayScrollbars -->
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+    <!-- Daterange picker -->
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/daterangepicker/daterangepicker.css">
+    <!-- summernote -->
+    <link rel="stylesheet"
+        href="https://subrangup.smartunionbd.com/adminlte/plugins/summernote/summernote-bs4.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.3.0/css/responsive.dataTables.min.css">
+    <link href="https://cdn.datatables.net/1.13.5/css/dataTables.bootstrap4.min.css" rel="stylesheet">
+    <link href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.bootstrap4.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://subrangup.smartunionbd.com/adminlte/custom.css">
+    <!-- jQuery -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/jquery/jquery.min.js"></script>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
-            font-family: 'Hind Siliguri', sans-serif;
-            background: #f5f5f5;
-            color: #333;
-            top: 0!important;
+            font-family: 'SolaimanLipi', Arial, sans-serif !important;
         }
-
-       .goog-te-banner-frame,.goog-logo-link,.goog-te-gadget {
-            display: none!important;
-        }
-
-       .bismillah {
-            font-family: 'Amiri', serif;
-            text-align: center;
-            font-size: 32px;
-            font-weight: 700;
-            padding: 20px 10px 10px;
-            background: linear-gradient(135deg, #d4af37, #f2d377);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-       .subtitle {
-            text-align: center;
-            font-size: 18px;
-            color: #666;
-            margin-bottom: 20px;
-        }
-
-        header {
-            background: white;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-       .header-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 15px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-       .logo-section {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-       .logo-section img {
-            width: 50px;
-            height: 50px;
-            border-radius: 8px;
-            object-fit: cover;
-        }
-
-       .logo-section h1 {
-            font-size: 24px;
-            font-weight: 600;
-            color: #2c3e50;
-        }
-
-       .language-selector {
-            position: relative;
-        }
-
-       .lang-btn {
-            background: #3498db;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 15px;
-            font-family: 'Hind Siliguri', sans-serif;
-            transition: 0.3s;
-        }
-
-       .lang-btn:hover {
-            background: #2980b9;
-        }
-
-        #google_translate_element {
-            position: absolute;
-            top: 45px;
-            right: 0;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-            padding: 10px;
-            display: none;
-        }
-
-       .main-options {
-            max-width: 1200px;
-            margin: 30px auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-       .option-card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-            text-align: center;
-            transition: 0.3s;
-        }
-
-       .option-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.12);
-        }
-
-       .option-card h2 {
-            font-size: 28px;
-            margin-bottom: 15px;
-            color: #2c3e50;
-        }
-
-       .btn-start {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            padding: 12px 35px;
-            border-radius: 25px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            font-family: 'Hind Siliguri', sans-serif;
-            transition: 0.3s;
-            text-decoration: none;
-            display: inline-block;
-        }
-
-       .btn-start:hover {
-            transform: scale(1.05);
-            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
-        }
-
-       .banner-section {
-            max-width: 1200px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-       .banner {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-        }
-
-       .banner img {
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-            display: block;
-        }
-
-       .banner-options {
-            padding: 20px;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-            background: #fafafa;
-        }
-
-        footer {
-            background: #2c3e50;
-            color: white;
-            text-align: center;
-            padding: 30px 20px;
-            margin-top: 50px;
-        }
-
-       .admin-link {
-            color: #95a5a6;
-            text-decoration: none;
-            font-size: 13px;
-            margin-top: 10px;
-            display: inline-block;
-            cursor: pointer;
-        }
-
-       .admin-link:hover {
-            color: white;
-        }
-
-       .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
+        .service-box {
             width: 100%;
             height: 100%;
-            background: rgba(0,0,0,0.7);
-            z-index: 1000;
-            justify-content: center;
-            align-items: center;
-        }
-
-       .modal.active {
-            display: flex;
-        }
-
-       .modal-content {
             background: white;
-            padding: 30px;
-            border-radius: 12px;
-            max-width: 500px;
-            width: 90%;
-            max-height: 80vh;
-            overflow-y: auto;
+            border: 1px solid darkblue;
+            text-align: center;
+            padding: 3px;
         }
 
-       .modal-content h3 {
-            margin-bottom: 20px;
-            color: #2c3e50;
+        .divider {
+            margin: 5px 0px;
+            border-bottom: 2px solid;
         }
 
-       .form-group {
-            margin-bottom: 15px;
+        .content-wrapper>.content {
+            padding: 0.5rem .5rem;
         }
 
-       .form-group label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: 500;
+        .brand-address {
+            font-size: 20px;
+            font-weight: bold;
+            color: yellow;
         }
 
-       .form-group input {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            font-family: 'Hind Siliguri', sans-serif;
-        }
-
-       .btn {
-            background: #3498db;
+        .brand-text {
+            font-size: 2rem;
             color: white;
-            border: none;
-            padding: 10px 25px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-family: 'Hind Siliguri', sans-serif;
-            margin-right: 10px;
         }
 
-       .btn:hover {
-            background: #2980b9;
+        .welcome_box {
+            margin: 10px 0;
+
+            .wlwrapper {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                background-color: #EAEAEA;
+            }
+
+            marquee {
+                flex-grow: 1;
+                width: 60%;
+
+                span {
+                    margin-right: 20px;
+
+                    i {
+                        color: darkblue;
+                        font-size: 16px;
+                        margin-right: 15px;
+                    }
+                }
+            }
         }
 
-       .btn-danger {
-            background: #e74c3c;
+        .welcome_tag {
+            width: 95px;
+            background-color: darkblue;
+            padding: 5px 12px 5px 12px;
+            color: #fff;
+
+            span {
+                font-size: 18px;
+            }
         }
 
-       .btn-danger:hover {
-            background: #c0392b;
-        }
-
-        @media (max-width: 768px) {
-           .bismillah { font-size: 24px; }
-           .header-content { flex-direction: column; gap: 15px; }
-           .banner img { height: 200px; }
-        }
     </style>
+    <style>
+.animated-border {
+    position: relative;
+    z-index: 1;
+    border: 3px solid transparent;
+    border-radius: 5px;
+    animation: border-glow 3s linear infinite;
+}
+
+@keyframes border-glow {
+    0% {
+        box-shadow: 0 0 5px #00c0ef, 0 0 10px #00c0ef;
+    }
+    50% {
+        box-shadow: 0 0 15px #00c0ef, 0 0 30px #00c0ef;
+    }
+    100% {
+        box-shadow: 0 0 5px #00c0ef, 0 0 10px #00c0ef;
+    }
+}
+
+.importantLinkList {
+    background-color: rgb(245, 245, 245);
+    padding: 10px 10px 20px;
+    border-width: 1px 2px 2px 1px;
+    border-style: solid;
+    border-color: rgb(204, 204, 204);
+    border-image: initial;
+}
+.importantLinkList a {
+    display: block;
+    border-bottom: 1px solid aqua;
+}
+.media-body h2 {
+    font-size: 16px;
+}
+.event-meta ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin: 0px;
+    font-size: 12px;
+    padding: 0px;
+    margin-bottom: 2px;
+}
+.faq-single {
+    border-bottom: 1px solid lightblue;
+    padding: 5px 0px;
+}
+</style>
+<style>
+  .navbar-nav .nav-link {
+    color: #ffffff !important; /* Custom base color */
+  }
+
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link:focus {
+    color: #0069d9 !important; /* Hover color */
+  }
+
+  .navbar-nav .nav-link.active,
+  .navbar-nav .nav-link.show,
+  .navbar-nav .show > .nav-link,
+  .navbar-nav .active > .nav-link {
+    color: #0056b3 !important; /* Active state color */
+  }
+
+  .navbar-nav .nav-link.disabled {
+    color: #6c757d !important; /* Disabled color */
+  }
+</style>
+
 </head>
-<body>
-    <div class="bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
-    <div class="subtitle">চলুন কেনাকাটা শুরু করা যাক</div>
 
-    <header>
-        <div class="header-content">
-            <div class="logo-section">
-                <img id="siteLogo" src="https://via.placeholder.com/50" alt="Logo">
-                <h1 id="siteName">BithiLikha Store</h1>
-          </div>
-    </header>
+<body class="hold-transition layout-top-nav">
+    <div class="wrapper">
+        <div class="container-fluid px-0"
+            style="background: linear-gradient(#00000060, #00000060), url('https://cdn.techghor.com.bd/demo.smartunionbd.com/galleries/1753694183_%E0%A6%97%E0%A7%8B%E0%A6%AE%E0%A6%A4%E0%A7%80_%E0%A6%A8%E0%A6%A6%E0%A7%80,_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE.jpg') no-repeat center bottom; background-size: cover;">
 
-    <div class="main-options">
-        <div class="option-card">
-            <h2>বই</h2>
-            <a href="https://bithilikha.lovable.app" class="btn-start">শুরু করুন</a>
+            <div class="container py-3">
+                <div class="row align-items-center">
+                    <div class="col-12 col-sm-auto text-center mb-2 mb-sm-0">
+                        <img src="https://subrangup.smartunionbd.com/storage/uploads/1726313051_IMG-20240514-WA0016_-_Sarwar_kamal_copy-removebg-preview.png"
+                            alt="৪নং সাবরাং ইউনিয়ন পরিষদ" class="img-fluid img-circle elevation-3 bg-white p-1"
+                            style="max-height: 60px; width: auto;" id="header-logo">
+                    </div>
+                    <div class="col text-center text-sm-left">
+                        <a href="https://subrangup.smartunionbd.com">
+                            <h1 class="m-0 text-white" id="header-title">
+                                ৪নং সাবরাং ইউনিয়ন পরিষদ
+                            </h1>
+                            <p class="m-0 text-warning" id="header-address">
+                                টেকনাফ, কক্সবাজার
+                            </p>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="option-card">
-            <h2>প্রোডাক্ট</h2>
-            <a href="https://bithilikha.bolt.host/" class="btn-start">শুরু করুন</a>
+
+        <style>
+            #header-title {
+                font-size: 1.25rem;
+                font-weight: bold;
+            }
+
+            #header-address {
+                font-size: 0.95rem;
+            }
+
+            /* Medium devices (tablets, ≥768px) */
+            @media (min-width: 768px) {
+                #header-logo {
+                    max-height: 80px !important;
+                }
+
+                #header-title {
+                    font-size: 2rem;
+                }
+
+                #header-address {
+                    font-size: 1.1rem;
+                }
+            }
+
+            /* Large devices (desktops, ≥1200px) */
+            @media (min-width: 1200px) {
+                #header-logo {
+                    max-height: 100px !important;
+                }
+
+                #header-title {
+                    font-size: 2.5rem;
+                }
+
+                #header-address {
+                    font-size: 1.25rem;
+                }
+            }
+            .carousel-inner img {
+                height: 400px;
+                object-fit: cover;
+            }
+.box {
+    position: relative;
+    border-radius: 3px;
+    background: #ffffff;
+    border-top: 3px solid #d2d6de;
+    margin-bottom: 20px;
+    width: 100%;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.box.box-solid.box-primary {
+    border: 1px solid darkblue;
+}
+.box-header {
+    color: #444;
+    display: block;
+    padding: 10px;
+    position: relative;
+}
+.box-header.with-border {
+    border-bottom: 1px solid #f4f4f4;
+}
+.box.box-solid.box-primary>.box-header {
+    color: #fff;
+    background: darkblue;
+    background-color: darkblue;
+}
+.box-header>.fa, .box-header>.glyphicon, .box-header>.ion, .box-header .box-title {
+    font-size: 18px;
+    margin: 0;
+    line-height: 1;
+}
+.box-body {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+    padding: 10px;
+}
+
+        </style>
+
+
+
+
+
+        <nav class="main-header navbar navbar-expand-md navbar-light navbar-white">
+            <div class="container" style="background: darkblue; border-radius:5px;">
+                
+                <button class="navbar-toggler order-1" type="button" data-toggle="collapse"
+                    data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse order-3" id="navbarCollapse">
+
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a href="https://subrangup.smartunionbd.com" class="nav-link"><i class="fa fa-home"></i>
+                                হোম</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a id="dropdownSubMenu10" href="#" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false"
+                                class="nav-link dropdown-toggle">আমাদের কথা</a>
+                            <ul aria-labelledby="dropdownSubMenu10" class="dropdown-menu border-0 shadow">
+                                <li><a href="#" class="dropdown-item">এক নজরে ইউনিয়ন পরিষদ</a></li>
+                                <li><a href="#" class="dropdown-item">ইতিহাস ও পরিচিতি</a></li>
+                                <li><a href="#" class="dropdown-item">লক্ষ্য ও উদ্দেশ্য</a></li>
+                                <li><a href="#" class="dropdown-item">পরিকল্পনা</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a id="dropdownSubMenu2" href="#" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false"
+                                class="nav-link dropdown-toggle"> জন প্রতিনিধি </a>
+                            <ul aria-labelledby="dropdownSubMenu2" class="dropdown-menu border-0 shadow">
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8" class="dropdown-item">চেয়ারম্যান</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%20%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8" class="dropdown-item">প্যানেল চেয়ারম্যান</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%AE%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0" class="dropdown-item">মেম্বার</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95%20%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8" class="dropdown-item">সাবেক চেয়ারম্যান</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95%20%E0%A6%AE%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0" class="dropdown-item">সাবেক মেম্বার</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item dropdown">
+                            <a id="dropdownSubMenu4" href="#" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false"
+                                class="nav-link dropdown-toggle">কর্মকর্তা-কর্মচারী</a>
+                            <ul aria-labelledby="dropdownSubMenu4" class="dropdown-menu border-0 shadow">
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%A8%20%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97" class="dropdown-item">প্রশাসন বিভাগ</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%20%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97" class="dropdown-item">প্রকৌশল বিভাগ</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/employee/department/%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE" class="dropdown-item">উদ্যোক্তা</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a id="dropdownSubMenu5" href="#" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false"
+                                class="nav-link dropdown-toggle">আপডেট</a>
+                            <ul aria-labelledby="dropdownSubMenu5" class="dropdown-menu border-0 shadow">
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C-%E0%A6%87%E0%A6%AD%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F" class="dropdown-item">নিউজ-ইভেন্ট</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%A8%E0%A7%8B%E0%A6%9F%E0%A6%BF%E0%A6%B6" class="dropdown-item">নোটিশ</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%8F%E0%A6%A8%E0%A6%93%E0%A6%B8%E0%A6%BF%20%28NOC%29" class="dropdown-item">এনওসি (NOC)</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA" class="dropdown-item">প্রকল্প</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%9F" class="dropdown-item">বাজেট</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0" class="dropdown-item">টেন্ডার</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/notice/category/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8-%E0%A6%AE%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A7%9F%E0%A6%BE" class="dropdown-item">প্রেস-মিডিয়া</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a id="dropdownSubMenu6" href="#" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false"
+                                class="nav-link dropdown-toggle">গ্যালারী</a>
+                            <ul aria-labelledby="dropdownSubMenu6" class="dropdown-menu border-0 shadow">
+                                <li><a href="https://subrangup.smartunionbd.com/galleries/type/Photo" class="dropdown-item">ফটো গ্যালারী</a></li>
+                                <li><a href="https://subrangup.smartunionbd.com/galleries/type/Video" class="dropdown-item">ভিডিও</a></li>
+                            </ul>
+                        </li>
+                                                <li class="nav-item">
+                            <a href="https://subrangup.smartunionbd.com/tracking"
+                                class="nav-link">সনদ যাচাই</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://subrangup.smartunionbd.com/contacts"
+                                class="nav-link">যোগাযোগ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="welcome_box">
+            <div class="container">
+                <div class="wlwrapper">
+                    <div class="welcome_tag">
+                        <span>স্বাগতম</span>
+                    </div>
+                    <marquee direction="left" height="">
+                        <span><i class="fa fa-solid fa-play"></i>আপনার সন্তানকে শিক্ষা প্রতিষ্ঠানে পাঠান</span>
+                        <span><i class="fa fa-solid fa-play"></i>মাদক মুক্ত সমাজ গঠন করুন</span>
+                        
+                        <span><i class="fa fa-solid fa-play"></i>আবর্জনা সঠিক স্থানে ফেলুন</span>
+                        <span><i class="fa fa-solid fa-play"></i>আপনার সন্তানের জন্ম নিবন্ধন সম্পন্ন করুন</span>
+                        
+                        <span><i class="fa fa-solid fa-play"></i>আপনার পরিবেশকে পরিচ্ছন্ন রাখুন</span>
+                    </marquee>
+                </div>
+            </div>
         </div>
+
+
+
+        <div class="content-wrapper">
+            <div class="content">
+                <style>
+                    .profile-img {
+                        max-width: 100%;
+                        border: 4px solid #007bff;
+                        border-radius: 8px;
+                    }
+                    .info-label {
+                        font-weight: 600;
+                        color: #555;
+                        text-align: right;
+                    }
+                    .info-value {
+                        color: #000;
+                    }
+                </style>
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-12">
+                    <div class="box box-primary box-solid mt-3 text-left">
+                        <div class="box-header with-border">
+                        <h3 class="box-title text-left"><i class="fa fa-paperclip"></i> উদ্যোক্তা</h3>
+                        <!-- /.box-tools -->
+                        </div>
+                        <!-- /.box-header -->
+                        <div class="box-body" style="text-align: justify;">
+                            <div class="row">
+                                <!-- Left Side (Image) -->
+                                <div class="col-md-4 text-center mb-3">
+                                    <img src="" alt="Employee Photo" class="profile-img mb-3">
+                                </div>
+
+                                <!-- Right Side (Info) -->
+                                <div class="col-md-8">
+                                    <div class="row mb-2">
+                                        <div class="col-sm-4 info-label">এনআইডি নম্বর</div>
+                                        <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">পূর্ণ নাম</div>
+                                    <div class="col-sm-8 info-value">আবদুল গণি</div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">জন্ম তারিখ</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">পদবী</div>
+                                    <div class="col-sm-8 info-value">ইউডিসি - উদ্যোক্তা</div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">রক্তের গ্রুপ</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">পিতার নাম</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">মাতার নাম</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">ঠিকানা</div>
+                                    <div class="col-sm-8 info-value">আছার বনিয়া, সাবরাং ইউনিয়ন পরিষদ, উপজেলা: টেকনাফ, জেল: কক্সবাজার।</div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">মোবাইল নম্বর</div>
+                                    <div class="col-sm-8 info-value">০১৮৬৯২২১৭৬০</div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">ই-মেইল এড্রেস</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">প্রথম যোগদান</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                    <div class="row mb-2">
+                                    <div class="col-sm-4 info-label">অত্র প্রতিষ্ঠানে যোগদান</div>
+                                    <div class="col-sm-8 info-value"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- /.box-body -->
+                    </div>
+                </div>
+            </div>
+        </div>
+            </div>
+
+        </div>
+
+
+        <aside class="control-sidebar control-sidebar-dark">
+
+        </aside>
+
+
+        <footer class="main-footer">
+
+            <div class="float-right">
+                <div class="karigori">
+					কারিগরি সহযোগিতায় 
+					<a href="https://mastertech.com.bd" target="_blank">: মাস্টারটেক</a>
+				</div>
+            </div>
+
+            <strong>কপিরাইট &copy; ২০২৬, <a
+                    href="#">৪নং সাবরাং ইউনিয়ন পরিষদ</a>.</strong>
+        </footer>
     </div>
 
-    <div class="banner-section" id="bannerSection">
-        <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=1" alt="Banner 1" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-        <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=2" alt="Banner 2" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-        <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=3" alt="Banner 3" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-        <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=2" alt="Banner 2" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-             </div>
-         </div>
-         <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=2" alt="Banner 2" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-             <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=2" alt="Banner 2" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-             <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=2" alt="Banner 2" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-             <div class="banner">
-            <img src="https://picsum.photos/1200/300?random=2" alt="Banner 2" class="banner-img">
-            <div class="banner-options">
-                <a href="https://bithilikha.lovable.app" class="btn-start">বই - শুরু করুন</a>
-                <a href="https://bithilikha.bolt.host/" class="btn-start">প্রোডাক্ট - শুরু করুন</a>
-            </div>
-        </div>
-    </div>
 
-    <footer>
-        <p>&copy; 2026 BithiLikha Store. সর্বস্বত্ব সংরক্ষিত।</p>
-        <a class="admin-link" onclick="openAdmin()">Admin</a>
-    </footer>
+    <!-- jQuery UI 1.11.4 -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/jquery-ui/jquery-ui.min.js"></script>
+    <!-- Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+    <script>
+        $.ajaxSetup({
+            headers: {
+                'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+            }
+        });
+        $.widget.bridge('uibutton', $.ui.button)
 
-    <div id="adminModal" class="modal">
-        <div class="modal-content">
-            <h3 id="adminTitle">অ্যাডমিন লগইন</h3>
-            <div id="loginForm">
-                <div class="form-group">
-                    <label>ইমেইল</label>
-                    <input type="email" id="adminEmail" placeholder="admin@example.com">
-                </div>
-                <div class="form-group">
-                    <label>পাসওয়ার্ড</label>
-                    <input type="password" id="adminPass" placeholder="••••••••">
-                </div>
-                <button class="btn" onclick="adminLogin()">লগইন</button>
-                <button class="btn-danger" onclick="closeAdmin()">বন্ধ করুন</button>
-            </div>
-            <div id="adminDashboard" style="display:none;">
-                <h4>Site Branding</h4>
-                <div class="form-group">
-                    <label>সাইটের নাম</label>
-                    <input type="text" id="editSiteName">
-                    <button class="btn" onclick="updateSiteName()">আপডেট করুন</button>
-                </div>
-                <div class="form-group">
-                    <label>লোগো আপলোড</label>
-                    <input type="file" id="logoFile" accept="image/*">
-                    <button class="btn" onclick="uploadLogo()">আপলোড করুন</button>
-                </div>
-                <hr style="margin: 20px 0;">
-                <h4>Banner Management</h4>
-                <div id="bannerList"></div>
-                <button class="btn-danger" onclick="adminLogout()">লগআউট</button>
-            </div>
-        </div>
-    </div>
-
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'bn',
-                includedLanguages: 'bn,en,hi,ar,ur,es,fr',
-                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <!-- Bootstrap 4 -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/bootstrap/js/bootstrap.bundle.min.js">
+    </script>
+    <!-- ChartJS -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/chart.js/Chart.min.js"></script>
+    <!-- Sparkline -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/sparklines/sparkline.js"></script>
+    <!-- JQVMap -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/jqvmap/jquery.vmap.min.js"></script>
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/jqvmap/maps/jquery.vmap.usa.js"></script>
+    <!-- jQuery Knob Chart -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/jquery-knob/jquery.knob.min.js"></script>
+    <!-- daterangepicker -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/moment/moment.min.js"></script>
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/daterangepicker/daterangepicker.js"></script>
+    <!-- Summernote -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/summernote/summernote-bs4.min.js"></script>
+    <!-- overlayScrollbars -->
+    <script
+        src="https://subrangup.smartunionbd.com/adminlte/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js">
+    </script>
+
+
+
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/select2/js/select2.full.min.js"></script>
+    <script
+        src="https://subrangup.smartunionbd.com/adminlte/plugins/bootstrap4-duallistbox/jquery.bootstrap-duallistbox.min.js">
+    </script>
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/inputmask/jquery.inputmask.min.js"></script>
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/bs-stepper/js/bs-stepper.min.js"></script>
+    <script src="https://subrangup.smartunionbd.com/adminlte/plugins/dropzone/min/dropzone.min.js"></script>
+
+
+    <!-- AdminLTE App -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/dist/js/adminlte.js"></script>
+    <!-- AdminLTE for demo purposes -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/dist/js/demo.js"></script>
+    <!-- AdminLTE dashboard demo (This is only for demo purposes) -->
+    <script src="https://subrangup.smartunionbd.com/adminlte/dist/js/pages/dashboard.js"></script>
+    <script type="text/javascript" src="https://subrangup.smartunionbd.com/datatables/jquery.dataTables.min.js">
+    </script>
+    <script type="text/javascript" src="https://subrangup.smartunionbd.com/datatables/dataTables.bootstrap4.min.js">
+    </script>
+    <script type="text/javascript" src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js">
+    </script>
+    <script type="text/javascript" src="https://cdn.datatables.net/responsive/2.5.0/js/responsive.bootstrap4.min.js">
+    </script>
+
 
     <script>
-        // Load saved data
-        window.onload = function() {
-            if(localStorage.getItem('siteName')) {
-                document.getElementById('siteName').textContent = localStorage.getItem('siteName');
-                document.getElementById('editSiteName').value = localStorage.getItem('siteName');
-            }
-            if(localStorage.getItem('siteLogo')) {
-                document.getElementById('siteLogo').src = localStorage.getItem('siteLogo');
-            }
+        $(function () {
+            //Initialize Select2 Elements
+            $('.select2').select2()
 
-            // Load banners
-            const banners = document.querySelectorAll('.banner-img');
-            banners.forEach((img, i) => {
-                const saved = localStorage.getItem('banner' + i);
-                if(saved) img.src = saved;
+            //Initialize Select2 Elements
+            $('.select2bs4').select2({
+                theme: 'bootstrap4'
+            })
+
+            $('.datepicker').daterangepicker({
+                singleDatePicker: true,
+                showDropdowns: true
             });
-        }
 
-        function toggleTranslate() {
-            const el = document.getElementById('google_translate_element');
-            el.style.display = el.style.display === 'none'? 'block' : 'none';
-        }
 
-        // Admin Functions
-        function openAdmin() {
-            document.getElementById('adminModal').classList.add('active');
-            if(localStorage.getItem('adminLoggedIn') === 'true') {
-                showDashboard();
-            }
-        }
+            $("input[data-bootstrap-switch]").each(function () {
+                $(this).bootstrapSwitch('state', $(this).prop('checked'));
+            })
 
-        function closeAdmin() {
-            document.getElementById('adminModal').classList.remove('active');
-        }
+        })
+        // BS-Stepper Init
+        document.addEventListener('DOMContentLoaded', function () {
+            window.stepper = new Stepper(document.querySelector('.bs-stepper'))
+        })
 
-        function adminLogin() {
-            const email = document.getElementById('adminEmail').value;
-            const pass = document.getElementById('adminPass').value;
-
-            let adminEmail = localStorage.getItem('adminEmail');
-            let adminPass = localStorage.getItem('adminPass');
-
-            if(!adminEmail) {
-                // First time signup
-                if(email && pass) {
-                    localStorage.setItem('adminEmail', email);
-                    localStorage.setItem('adminPass', pass);
-                    localStorage.setItem('adminLoggedIn', 'true');
-                    showDashboard();
-                    alert('অ্যাডমিন একাউন্ট তৈরি হয়েছে!');
-                } else {
-                    alert('ইমেইল ও পাসওয়ার্ড দিন');
-                }
-            } else {
-                // Login
-                if(email === adminEmail && pass === adminPass) {
-                    localStorage.setItem('adminLoggedIn', 'true');
-                    showDashboard();
-                } else {
-                    alert('ভুল ইমেইল বা পাসওয়ার্ড');
-                }
-            }
-        }
-
-        function showDashboard() {
-            document.getElementById('loginForm').style.display = 'none';
-            document.getElementById('adminDashboard').style.display = 'block';
-            document.getElementById('adminTitle').textContent = 'অ্যাডমিন ড্যাশবোর্ড';
-            loadBannerList();
-        }
-
-        function adminLogout() {
-            localStorage.setItem('adminLoggedIn', 'false');
-            location.reload();
-        }
-
-        function updateSiteName() {
-            const name = document.getElementById('editSiteName').value;
-            localStorage.setItem('siteName', name);
-            document.getElementById('siteName').textContent = name;
-            alert('সাইটের নাম আপডেট হয়েছে!');
-        }
-
-        function uploadLogo() {
-            const file = document.getElementById('logoFile').files[0];
-            if(file) {
-                const reader = new FileReader();
-                reader.onload = function(e) {
-                    localStorage.setItem('siteLogo', e.target.result);
-                    document.getElementById('siteLogo').src = e.target.result;
-                    alert('লোগো আপলোড হয়েছে!');
-                }
-                reader.readAsDataURL(file);
-            } else {
-                alert('ফাইল সিলেক্ট করুন');
-            }
-        }
-
-        function loadBannerList() {
-            const list = document.getElementById('bannerList');
-            list.innerHTML = '';
-            for(let i = 0; i < 8; i++){
-                const div = document.createElement('div');
-                div.className = 'form-group';
-                div.innerHTML = `
-                    <label>ব্যানার ${i+1}</label>
-                    <input type="file" id="bannerFile${i}" accept="image/*">
-                    <button class="btn" onclick="uploadBanner(${i})">আপলোড</button>
-                `;
-                list.appendChild(div);
-            }
-        }
-        
-
-        function uploadBanner(index) {
-            const file = document.getElementById('bannerFile' + index).files[0];
-            if(file) {
-                const reader = new FileReader();
-                reader.onload = function(e) {
-                    localStorage.setItem('banner' + index, e.target.result);
-                    document.querySelectorAll('.banner-img')[index].src = e.target.result;
-                    alert('ব্যানার ' + (index+1) + ' আপলোড হয়েছে!');
-                }
-                reader.readAsDataURL(file);
-            }
-        }
     </script>
 </body>
+
 </html>
